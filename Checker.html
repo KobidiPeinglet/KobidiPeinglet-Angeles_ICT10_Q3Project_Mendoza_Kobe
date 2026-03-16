@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <title>Home</title>
+        <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .navbar-custom {
+            background-color: rgb(180, 197, 245); 
+        }
+        .navbar-custom .navbar-brand,
+        .navbar-custom .nav-link {
+            color: #fff;
+            justify-content: center;
+            margin: 0 15px;
+        }
+        .nav-item {
+            padding: 3px;
+            gap: 5px;
+        }
+        .navbar-custom .nav-link:hover {
+            color: #d1ecf1; 
+        }
+        body{
+            background-color: rgb(255, 254, 246);
+        }
+        .area{
+            margin-left: 600px;
+            margin-right: 600px;
+            margin-top: 100px;
+            background-color: rgb(248, 240, 225);
+            border-radius: 10px;
+            margin-bottom: 100px;
+            opacity: 0.8;
+        }
+        h1{
+            text-align: center;
+        }
+        .form{
+            margin: 30px;
+        }
+        .gs{
+            text-align: center;
+        }
+        select{
+            width: 400px;
+            height: 35px;
+            border-radius: 10px;
+            margin: 5px;
+        }
+        button{
+            margin: 20px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-custom">
+        <div class="container">
+        <a class="navbar-brand" href="#">Intramurals SY 2025-2026</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Log In/Sign Up</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Checker.html">Team Checker</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Players.html">Players</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+<div class="area"> <br>
+    <h1>Team Checker</h1>
+    <div class="form">
+            <p>Are you done with registration?</p>
+            <label for="reg">
+            <input type="radio" id="regY" name="status" value="Yes"> Yes</label>
+            <label for="reg">
+            <input type="radio" id="regN" name="status" value="No"> No</label> 
+            <br> <br>
+            <p>Do you have a medical certificate from the clinic?</p>
+            <label for="cert">
+            <input type="radio" id="certY" name="cert" value="Yes"> Yes</label>
+            <label for="cert">
+            <input type="radio" id="certN" name="cert" value="No"> No</label> <br> <br>
+            <p>What's your Grade & Section</p>
+        <div class="gs">
+            <select name="grade" id="grade">
+                <option>7</option>
+                <option>8</option>
+                <option>9</option>
+                <option>10</option>
+            </select> <br>
+            <select name="section" id="section">
+                <option>Ruby</option>
+                <option>Emerald</option>
+            </select> <br>
+            <button class="btn btn-primary" py-click="check">Check Team</button> <br>
+            <b><print id="output"></print></b> <br> <br>
+        </div>
+    </div>
+</div>
+        <script type="py" src="Checker.py"></script>
+</body>
+</html>
